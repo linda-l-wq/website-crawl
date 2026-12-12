@@ -1,6 +1,6 @@
 # website-crawl
 SEO-Audit
-# Multi-Page SEO Crawler (Google Colab)
+# Multi-Page SEO Crawler
 
 Ein Python-Skript für **Google Colab**, das Webseiten bzw. Unterseiten innerhalb eines Zielpfads crawlt, zentrale OnPage- und Struktur-Signale prüft und die Ergebnisse als farblich formatierte **SEO-Matrix (`.xlsx`)** direkt in **Google Drive** speichert.
 
